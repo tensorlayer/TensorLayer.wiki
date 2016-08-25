@@ -1,5 +1,11 @@
 # Welcome to the tensorlayer wiki!
 
+<a href="http://tensorlayer.readthedocs.io">
+<div align="center">
+	<img src="img/img_tensorlayer.png" width="30%" height="30%"/>
+</div>
+</a>
+
 TensorLayer is designed to use by both Researchers and Engineers, it is a transparent library built on the top of Google TensorFlow. It is designed to provide a higher-level API to TensorFlow in order to speed-up experimentations and developments. TensorLayer is easy to be extended and modified. In addition, we provide many examples and tutorials to help you to go through deep learning and reinforcement learning.
 
 The documentation is not only for describing how to use TensorLayer but also a tutorial to walk through different type of Neural Networks, Deep Reinforcement Learning and Natural Language Processing etc. In addition, TensorLayer’s tutorial also include all modularized implementation of Google TensorFlow Deep Learning tutorial, so you could read TensorFlow Deep Learning tutorial as the same time [en] [cn] .
