@@ -2,7 +2,7 @@
 
 <a href="http://tensorlayer.readthedocs.io">
 <div align="center">
-	<img src="img/img_tensorlayer.png" width="30%" height="30%"/>
+	<img src="user/my_figs/img_tensorlayer.png" width="30%" height="30%"/>
 </div>
 </a>
 
